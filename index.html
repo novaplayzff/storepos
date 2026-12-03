@@ -162,7 +162,7 @@ T.ur.loose="کھلی چیزیں (وزن سے)";T.ur.loose_new="نئی کھلی �
 function load(k,d){try{var v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
 function save(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
 var P=load("pos_products",{}),sales=load("pos_sales",[]),cart=[];
-var lang=load("pos_lang","ro"),voiceOn=load("pos_voice",true),editMode=false,newCode="";
+var lang=(function(l){return T[l]?l:"ro"})(load("pos_lang","ro")),voiceOn=load("pos_voice",true),editMode=false,newCode="";
 var $=function(i){return document.getElementById(i)};
 function t(k){return T[lang][k]}
 function money(n){return (Math.round(n*100)/100).toString()}
@@ -178,5 +178,4 @@ document.querySelectorAll("[data-ph]").forEach(function(e){e.placeholder=t(e.get
 $("lg").value=lang;$("smsg").textContent="";
 labels();drawCart();plist();report();klist();custNames();elist();licUI();lolist();qrshow()}
 function labels(){
-$("cam").textContent=stream?t("camoff"):t("cam");
-$("pm").textCont
+$("cam").textContent=stream?t("
