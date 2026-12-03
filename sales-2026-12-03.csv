@@ -1,0 +1,6 @@
+﻿"Bill","Date","Mode","Customer","Discount","Total","Status","Items"
+"1","12/3/2026, 8:21:41 AM","Cash","","0","10000","OK","Women capsule 50 + x1"
+"2","12/3/2026, 8:23:51 AM","QR/Card","","0","10000","OK","Women capsule 50 + x1"
+"3","12/3/2026, 8:31:09 AM","Cash","","0","1000","OK","Capsule x1"
+"4","12/3/2026, 11:07:39 AM","QR/Card","","0","1000","OK","Capsule x1"
+"5","12/3/2026, 11:08:53 AM","Cash","","0","48000","OK","Mash ki daal x60"
